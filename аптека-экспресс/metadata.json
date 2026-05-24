@@ -1,0 +1,6 @@
+{
+  "name": "Аптека Экспресс",
+  "description": "Полностью функциональное приложение аптеки с каталогом товаров, поиском по рецептам через ИИ, онлайн-заказами, отслеживанием доставки и личным кабинетом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
